@@ -1,0 +1,91 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 45px 0 24px;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.9) 60%, rgba(0, 0, 0, 0));
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo {
+  font-size: 50px;
+  line-height: 1;
+}
+
+.nav {
+  border: 1px solid var(--color-border);
+  border-radius: 80px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.navList {
+  display: flex;
+  align-items: center;
+  gap: 52px;
+  padding: 16px 40px;
+}
+
+.navLink {
+  font-size: 22px;
+  transition: color 0.2s ease;
+}
+
+.navLink:hover,
+.active {
+  color: var(--color-accent);
+}
+
+@media (max-width: 1100px) {
+  .navList {
+    gap: 28px;
+    padding: 14px 28px;
+  }
+
+  .navLink {
+    font-size: 18px;
+  }
+
+  .logo {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 20px 0 16px;
+  }
+
+  .inner {
+    flex-wrap: wrap;
+    row-gap: 16px;
+  }
+
+  .logo {
+    font-size: 32px;
+  }
+
+  /* Le menu passe sur sa propre ligne, sous le logo */
+  .nav {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .navList {
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 20px;
+  }
+
+  .navLink {
+    font-size: 16px;
+    white-space: nowrap;
+  }
+}

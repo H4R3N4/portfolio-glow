@@ -1,0 +1,73 @@
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.media {
+  position: relative;
+  aspect-ratio: 432 / 251;
+  border: 5px solid var(--color-accent);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover .media {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(129, 205, 57, 0.25);
+}
+
+.image,
+.placeholder {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.placeholder {
+  background: var(--color-placeholder);
+}
+
+.links {
+  position: absolute;
+  right: 13px;
+  bottom: 12px;
+  display: flex;
+  gap: 14px;
+}
+
+.iconButton {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--glass-25);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.iconButton:hover {
+  background: var(--color-accent);
+}
+
+.title {
+  margin-top: 21px;
+  padding-left: 9px;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.tags {
+  margin-top: 6px;
+  padding-left: 9px;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,53 @@
+.background {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Ellipse #75B839 floutée (blur 400px dans Figma) : un dégradé radial
+   donne le même rendu, sans le coût d'un filtre aussi lourd. */
+.glow {
+  position: fixed;
+  right: -35vw;
+  bottom: -70vh;
+  width: 115vw;
+  height: 115vw;
+  max-width: 1700px;
+  max-height: 1700px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(117, 184, 57, 0.55) 0%,
+    rgba(117, 184, 57, 0.25) 35%,
+    rgba(117, 184, 57, 0) 65%
+  );
+}
+
+.glass {
+  position: absolute;
+  top: -107px;
+  right: -160px;
+  width: 650px;
+  border-radius: 102px;
+  opacity: 0.9;
+}
+
+@media (max-width: 1024px) {
+  .glass {
+    width: 420px;
+    right: -140px;
+    opacity: 0.5;
+  }
+}
+
+@media (max-width: 768px) {
+  .glass {
+    width: 300px;
+    top: -60px;
+    opacity: 0.35;
+  }
+}

@@ -1,0 +1,17 @@
+.section {
+  padding-top: var(--section-gap);
+}
+
+/* 3 cartes puis 2 centrées, comme dans la maquette */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 82px 107px;
+}
+
+@media (max-width: 1200px) {
+  .grid {
+    gap: 40px;
+  }
+}

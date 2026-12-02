@@ -1,0 +1,92 @@
+.visual {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  aspect-ratio: 1 / 1.1;
+  margin-left: auto;
+}
+
+.ring {
+  position: absolute;
+  inset: 8% 0 4%;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+}
+
+.illustration {
+  position: relative;
+  width: 80%;
+  height: 100%;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.icon {
+  position: absolute;
+  animation: float 5s ease-in-out infinite;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.4));
+}
+
+.html {
+  top: 22%;
+  left: -6%;
+  width: 96px;
+}
+
+.css {
+  top: 52%;
+  left: -14%;
+  width: 82px;
+  animation-delay: -1.2s;
+}
+
+.node {
+  bottom: 4%;
+  left: 4%;
+  width: 70px;
+  animation-delay: -2.4s;
+}
+
+.figma {
+  top: 30%;
+  right: -4%;
+  width: 56px;
+  animation-delay: -3.6s;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@media (max-width: 900px) {
+  .visual {
+    max-width: 360px;
+    margin: 40px auto 0;
+  }
+
+  .html {
+    width: 72px;
+    left: -4%;
+  }
+
+  .css {
+    width: 60px;
+    left: -6%;
+  }
+
+  .node {
+    width: 52px;
+  }
+
+  .figma {
+    width: 42px;
+    right: -2%;
+  }
+}
