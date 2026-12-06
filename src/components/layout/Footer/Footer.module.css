@@ -31,6 +31,13 @@
   color: var(--color-accent);
 }
 
+.copyright {
+  margin-top: 32px;
+  font-size: var(--fs-xs);
+  color: var(--color-muted);
+  text-align: center;
+}
+
 .icon {
   width: 28px;
   height: 28px;

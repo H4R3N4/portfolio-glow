@@ -26,6 +26,8 @@ export default function Footer() {
             </li>
           ))}
         </ul>
+
+        <p className={styles.copyright}>© {new Date().getFullYear()} Nofidiana</p>
       </div>
     </footer>
   );

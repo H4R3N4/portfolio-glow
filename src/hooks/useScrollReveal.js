@@ -19,10 +19,11 @@ export function useScrollReveal() {
             observer.unobserve(entry.target);
           }
         },
-        // se déclenche un peu avant que l'élément n'atteigne le bas de l'écran
-        { rootMargin: '0px 0px -8% 0px' },
+        // se déclenche dès que l'élément entre à l'écran. Pas de marge négative :
+        // sur grand écran, le bas du footer n'y entrerait jamais.
+        { rootMargin: '0px' },
       );
-      const limit = window.innerHeight * 0.92;
+      const limit = window.innerHeight;
       // [data-manual] : éléments pilotés par leur composant (ex. le Hero)
       document.querySelectorAll('[data-reveal]:not([data-manual])').forEach((el) => {
         // déjà à l'écran (le Hero) : on l'affiche tout de suite

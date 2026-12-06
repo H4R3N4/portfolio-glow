@@ -1,6 +1,7 @@
 import facebookIcon from '@/assets/icons/facebook.svg';
 import whatsappIcon from '@/assets/icons/whatsapp.svg';
 import linkedinIcon from '@/assets/icons/linkedin.svg';
+import mailIcon from '@/assets/icons/mail.svg';
 
 // TODO: renseigner les vraies URLs Facebook et LinkedIn
 export const contacts = [
@@ -21,6 +22,12 @@ export const contacts = [
     label: 'Andriamifidinaly Manjariharena',
     href: '#',
     icon: linkedinIcon,
+  },
+  {
+    id: 'email',
+    label: 'harena.adr.peace@gmail.com',
+    href: 'mailto:harena.adr.peace@gmail.com',
+    icon: mailIcon,
   },
 ];
 
