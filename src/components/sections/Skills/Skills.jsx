@@ -1,3 +1,4 @@
+import { reveal } from '@/utils/reveal';
 import { skillGroups } from '@/data/skills';
 import { useLanguage } from '@/i18n/LanguageContext';
 import SectionTitle from '@/components/ui/SectionTitle/SectionTitle';
@@ -13,8 +14,13 @@ export default function Skills() {
         <SectionTitle id="skills-title">{t('skills.title')}</SectionTitle>
 
         <div className={styles.grid}>
-          {skillGroups.map((group) => (
-            <SkillGroup key={group.id} title={localize(group.title)} items={group.items} />
+          {skillGroups.map((group, index) => (
+            <SkillGroup
+              key={group.id}
+              title={localize(group.title)}
+              items={group.items}
+              {...reveal(index % 2)}
+            />
           ))}
         </div>
       </div>

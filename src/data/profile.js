@@ -6,7 +6,7 @@ export const profile = {
   role: { en: 'Software engineer.', fr: 'Ingénieur logiciel.' },
   intro: {
     en: "I'm a recent Master's graduate in Software Engineering with 3+ years of experience in web development and software design. Driven by curiosity and passion, I'm eager to take on new challenges, sharpen my skills, and build meaningful digital solutions.",
-    fr: "Récemment diplômé d'un Master en génie logiciel, j'ai plus de 3 ans d'expérience en développement web et en conception logicielle. Animé par la curiosité et la passion, je suis prêt à relever de nouveaux défis, à perfectionner mes compétences et à créer des solutions numériques qui ont du sens.",
+    fr: "Récemment diplômé d'un Master en génie logiciel, j'ai plus de 3 ans d'expérience en développement web et en conception logicielle. Animé par la curiosité et la passion, je suis prêt à relever de nouveaux défis, à perfectionner mes compétences et à créer des solutions numériques.",
   },
 };
 

@@ -1,3 +1,4 @@
+import { reveal } from '@/utils/reveal';
 import TagList from '@/components/ui/TagList/TagList';
 import { useLanguage } from '@/i18n/LanguageContext';
 import styles from './ExperienceItem.module.css';
@@ -7,7 +8,7 @@ export default function ExperienceItem({ period, role, company, description, log
   const companyName = localize(company);
 
   return (
-    <li className={styles.item}>
+    <li className={styles.item} {...reveal()}>
       <div className={styles.marker}>
         {logo && <img src={logo} alt={companyName} />}
       </div>

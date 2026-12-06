@@ -1,0 +1,41 @@
+import { useEffect } from 'react';
+
+/*
+ * Fait apparaître les éléments [data-reveal] quand ils entrent à l'écran.
+ * On attend la fin de l'écran de chargement (événement "loader:done" envoyé
+ * par index.html) : ainsi le Hero s'anime juste quand le loader s'efface.
+ * Chaque élément n'est animé qu'une seule fois.
+ */
+export function useScrollReveal() {
+  useEffect(() => {
+    let observer;
+
+    const start = () => {
+      observer = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            entry.target.dataset.shown = '';
+            observer.unobserve(entry.target);
+          }
+        },
+        // se déclenche un peu avant que l'élément n'atteigne le bas de l'écran
+        { rootMargin: '0px 0px -8% 0px' },
+      );
+      const limit = window.innerHeight * 0.92;
+      document.querySelectorAll('[data-reveal]').forEach((el) => {
+        // déjà à l'écran (le Hero) : on l'affiche tout de suite
+        if (el.getBoundingClientRect().top < limit) el.dataset.shown = '';
+        else observer.observe(el);
+      });
+    };
+
+    if (window.__loaderDone) start();
+    else window.addEventListener('loader:done', start, { once: true });
+
+    return () => {
+      window.removeEventListener('loader:done', start);
+      observer?.disconnect();
+    };
+  }, []);
+}

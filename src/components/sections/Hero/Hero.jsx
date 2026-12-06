@@ -1,3 +1,4 @@
+import { reveal } from '@/utils/reveal';
 import { profile } from '@/data/profile';
 import { primaryContactHref } from '@/data/contact';
 import { useLanguage } from '@/i18n/LanguageContext';
@@ -15,13 +16,13 @@ export default function Hero() {
       <div className={`container ${styles.inner}`}>
         <div className={styles.content}>
           <div className={styles.text}>
-            <h1 className={styles.title}>
+            <h1 className={styles.title} {...reveal(0)}>
               {t('hero.greeting')} <span className={styles.accent}>{profile.nickname}</span>.
             </h1>
-            <p className={styles.intro}>{localize(profile.intro)}</p>
+            <p className={styles.intro} {...reveal(1)}>{localize(profile.intro)}</p>
           </div>
 
-          <div className={styles.actions}>
+          <div className={styles.actions} {...reveal(2)}>
             <Button href={primaryContactHref}>{t('hero.contact')}</Button>
             <a
               href={primaryContactHref}
@@ -32,12 +33,12 @@ export default function Hero() {
             </a>
           </div>
 
-          <hr className={styles.divider} />
+          <hr className={styles.divider} {...reveal(3)} />
 
-          <Testimonial />
+          <Testimonial {...reveal(4)} />
         </div>
 
-        <HeroVisual />
+        <HeroVisual {...reveal(1)} />
       </div>
     </section>
   );

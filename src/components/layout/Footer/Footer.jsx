@@ -1,3 +1,4 @@
+import { reveal } from '@/utils/reveal';
 import { contacts } from '@/data/contact';
 import { useLanguage } from '@/i18n/LanguageContext';
 import styles from './Footer.module.css';
@@ -8,9 +9,9 @@ export default function Footer() {
   return (
     <footer id="contact" className={styles.footer}>
       <div className="container">
-        <p className={styles.callout}>{t('footer.callout')}</p>
+        <p className={styles.callout} {...reveal()}>{t('footer.callout')}</p>
 
-        <ul className={styles.list}>
+        <ul className={styles.list} {...reveal(1)}>
           {contacts.map((contact) => (
             <li key={contact.id}>
               <a

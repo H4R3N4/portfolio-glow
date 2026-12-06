@@ -1,3 +1,4 @@
+import { reveal } from '@/utils/reveal';
 import { projects } from '@/data/projects';
 import { useLanguage } from '@/i18n/LanguageContext';
 import SectionTitle from '@/components/ui/SectionTitle/SectionTitle';
@@ -13,8 +14,8 @@ export default function Projects() {
         <SectionTitle id="projects-title">{t('projects.title')}</SectionTitle>
 
         <ul className={styles.grid}>
-          {projects.map((project) => (
-            <li key={project.id}>
+          {projects.map((project, index) => (
+            <li key={project.id} {...reveal(index % 2)}>
               <ProjectCard {...project} />
             </li>
           ))}

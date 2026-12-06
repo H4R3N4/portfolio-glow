@@ -20,11 +20,11 @@ const orbitIcons = [
 ];
 
 /** Illustration du Hero : photo + cercles concentriques + logos en orbite. */
-export default function HeroVisual() {
+export default function HeroVisual(props) {
   const { t } = useLanguage();
 
   return (
-    <div className={styles.visual}>
+    <div className={styles.visual} {...props}>
       <div className={styles.orbits} aria-hidden="true">
         <div className={`${styles.ring} ${styles.large}`} />
         <div className={`${styles.ring} ${styles.medium}`} />

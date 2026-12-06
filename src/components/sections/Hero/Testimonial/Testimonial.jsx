@@ -3,11 +3,11 @@ import { useLanguage } from '@/i18n/LanguageContext';
 import styles from './Testimonial.module.css';
 
 /** Carte de recommandation en verre dépoli. */
-export default function Testimonial() {
+export default function Testimonial(props) {
   const { localize } = useLanguage();
 
   return (
-    <figure className={styles.card}>
+    <figure className={styles.card} {...props}>
       <span className={styles.quoteMark} aria-hidden="true">
         “
       </span>

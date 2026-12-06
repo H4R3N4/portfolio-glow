@@ -1,3 +1,4 @@
+import { reveal } from '@/utils/reveal';
 import { services } from '@/data/services';
 import { useLanguage } from '@/i18n/LanguageContext';
 import SectionTitle from '@/components/ui/SectionTitle/SectionTitle';
@@ -14,8 +15,8 @@ export default function Services() {
         <SectionTitle id="services-title">{t('services.title')}</SectionTitle>
 
         <ul className={styles.grid}>
-          {services.map((service) => (
-            <li key={service.id}>
+          {services.map((service, index) => (
+            <li key={service.id} {...reveal(index % 3)}>
               <ServiceCard
                 title={localize(service.title)}
                 description={localize(service.description)}

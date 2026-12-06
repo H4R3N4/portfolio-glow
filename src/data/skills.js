@@ -7,27 +7,27 @@ export const skillGroups = [
     items: [
       { en: 'Agile Methodology', fr: 'Méthode Agile' },
       { en: 'OOP', fr: 'POO' },
-      'Scrum',
+      'Scrum','Merise'
     ],
   },
   {
     id: 'languages',
     title: { en: 'Languages', fr: 'Langages' },
-    items: ['Javascript', 'Typescript', 'SQL', 'Python'],
+    items: ['Javascript', 'Typescript', 'SQL', 'Python', 'HTML', 'CSS', 'SASS'],
   },
   {
     id: 'databases',
     title: { en: 'Databases management', fr: 'Gestion de bases de données' },
-    items: ['Postgres', 'MySQL', 'SQLite', 'MongoDB'],
+    items: ['Postgres', 'MySQL', 'SQLite', 'MongoDB', 'Redis'],
   },
   {
     id: 'stacks',
     title: { en: 'Stacks & libraries', fr: 'Frameworks & bibliothèques' },
-    items: ['React', 'Next', 'Node JS', 'Tailwind CSS', 'Nest'],
+    items: ['React', 'Next', 'Node JS', 'Tailwind CSS', 'Nest', 'Express', 'Redux', 'Jest', 'React Testing Library'],
   },
   {
     id: 'tools',
     title: { en: 'Tools', fr: 'Outils' },
-    items: ['Git', 'Gitlab', 'Docker', 'Figma', 'n8n'],
+    items: ['Git', 'Gitlab', 'Docker', 'Figma', 'n8n', 'Trello', 'Jira', 'Notion'],
   },
 ];
