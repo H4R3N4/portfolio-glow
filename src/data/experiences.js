@@ -11,11 +11,11 @@ export const experiences = [
   {
     id: 'tetika',
     period: { en: 'August 2026 - January 2027', fr: 'Début août 2026 - janvier 2027' },
-    role: { en: 'Full Stack Developer', fr: 'Développeur Fullstack' },
+    role: { en: 'Full Stack Intern', fr: 'Stagiaire Full Stack' },
     company: 'MANAO TETIKA CONSEIL',
     description: {
-      en: 'As a Full Stack and DevOps developer, I designed, built and maintained a real-time collaborative spreadsheet integrated into the Manao platform.',
-      fr: "En tant que développeur Fullstack et DevOps, j'ai conçu, réalisé et maintenu un tableur collaboratif en temps réel intégré à la plateforme Manao.",
+      en: 'During my Full Stack internship, I designed, built and maintained a real-time collaborative spreadsheet integrated into the Manao platform, and took part in its DevOps setup.',
+      fr: "Lors de mon stage Full Stack, j'ai conçu, réalisé et maintenu un tableur collaboratif en temps réel intégré à la plateforme Manao, et participé à sa mise en place DevOps.",
     },
     logo: tetikaLogo,
     tags: ['Manao', 'Fullstack', 'DevOps'],
