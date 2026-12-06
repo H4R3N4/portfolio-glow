@@ -1,0 +1,98 @@
+[
+  {
+    "id": "medikiosk",
+    "title": "Medikiosk",
+    "image": "medikiosk.png",
+    "github": null,
+    "demo": "https://app.mymedikiosk.com",
+    "technologies": ["Laravel Nova", "Next.js", "Docker"],
+    "description": {
+      "fr": "Application de gestion de kiosques pharmaceutique en ligne avec interface complète de gestion et Tableau de bord.",
+      "en": "Online pharmaceutical kiosk management application with a full management interface and dashboard."
+    }
+  },
+  {
+    "id": "coliwaiz-support",
+    "title": "Coliwaiz Support",
+    "image": "coliwaiz.png",
+    "github": null,
+    "demo": "https://coliwaiz.com",
+    "technologies": ["Laravel", "React Ts", "Rabbit Mq"],
+    "description": {
+      "fr": "Service de support client et messagerie interne pour plateforme de fret avec notifications temps réel.",
+      "en": "Customer support service and internal messaging for a freight platform with real-time notifications."
+    }
+  },
+  {
+    "id": "e-legalisation",
+    "title": "E-legalisation",
+    "image": "bacc.png",
+    "github": "https://github.com/H4R3N4/StageL2Frontend",
+    "demo": null,
+    "technologies": ["React Js", "Laravel", "MySQL"],
+    "description": {
+      "fr": "Application de suivi des étapes de légalisation des actes administratifs avec workflow complet.",
+      "en": "Application to track the legalization steps of administrative documents with a complete workflow."
+    }
+  },
+  {
+    "id": "task-manager-app",
+    "title": "Task Manager App",
+    "image": "ordnpm.png",
+    "github": "https://github.com",
+    "demo": "https://ordnpm.netlify.app/",
+    "technologies": ["Vue.js", "Firebase", "Tailwind"],
+    "description": {
+      "fr": "Application de gestion de tâches collaboratives avec drag-and-drop et temps réel.",
+      "en": "Collaborative task management application with drag-and-drop and real-time updates."
+    }
+  },
+  {
+    "id": "niakama-corp",
+    "title": "Niakama Corp",
+    "image": "niakama.png",
+    "github": null,
+    "demo": "https://niakama.netlify.app",
+    "technologies": ["React.js"],
+    "description": {
+      "fr": "Portfolio profesionnelle d'une entreprise sigma",
+      "en": "Professional portfolio for a sigma company."
+    }
+  },
+  {
+    "id": "portfolio",
+    "title": "Portfolio",
+    "image": "portfolio.png",
+    "github": null,
+    "demo": "#",
+    "technologies": ["Next.js"],
+    "description": {
+      "fr": "Mon portfolio professionnelle",
+      "en": "My professional portfolio."
+    }
+  },
+  {
+    "id": "giveaway",
+    "title": "Giveaway Giveaway",
+    "image": "giveaway.jpeg",
+    "github": null,
+    "demo": "https://draw-giveaway.vercel.app/",
+    "technologies": ["Next.js"],
+    "description": {
+      "fr": "Plateforme de gestion de giveaway et de tirage au sort avec animation et gestion des prix.",
+      "en": "Giveaway management and prize draw platform with animation and prize management."
+    }
+  },
+  {
+    "id": "sakafo-gasy",
+    "title": "Sakafo Gasy",
+    "image": "sakafogasy.jpeg",
+    "github": null,
+    "demo": "https://sakafogasy.vercel.app/",
+    "technologies": ["React JS"],
+    "description": {
+      "fr": "Blog web pour les recettes culinaires, spécialement pour la cuisine traditionnelle malgache.",
+      "en": "Web blog for traditional Malagasy culinary recipes and cooking inspiration."
+    }
+  }
+]

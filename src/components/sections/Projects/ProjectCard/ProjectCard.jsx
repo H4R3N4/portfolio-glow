@@ -19,12 +19,20 @@ function ExternalIcon() {
   );
 }
 
-export default function ProjectCard({ title, image, tags, repoUrl, liveUrl }) {
+export default function ProjectCard({
+  title,
+  image,
+  description,
+  tags,
+  repoUrl,
+  liveUrl,
+  lang = 'en',
+}) {
   return (
     <article className={styles.card}>
       <div className={styles.media}>
         {image ? (
-          <img className={styles.image} src={image} alt={title} />
+          <img className={styles.image} src={image} alt={`Capture d'écran de ${title}`} loading="lazy" />
         ) : (
           <div className={styles.placeholder} aria-hidden="true" />
         )}
@@ -56,6 +64,7 @@ export default function ProjectCard({ title, image, tags, repoUrl, liveUrl }) {
       </div>
 
       <h3 className={styles.title}>{title}</h3>
+      {description && <p className={styles.description}>{description[lang] ?? description.en}</p>}
       <TagList items={tags} className={styles.tags} />
     </article>
   );

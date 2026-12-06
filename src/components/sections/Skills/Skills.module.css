@@ -2,16 +2,24 @@
   padding-top: var(--section-gap);
 }
 
+/*
+ * Grille 2 colonnes × 3 rangées.
+ * Les colonnes sont assez larges pour que chaque groupe d'étiquettes tienne
+ * sur une seule ligne : toutes les rangées ont ainsi la même hauteur et les
+ * blocs de la 2e colonne sont alignés sur ceux de la 1re.
+ */
 .grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 380px));
+  grid-template-columns: repeat(2, minmax(0, 440px));
   justify-content: center;
-  gap: clamp(32px, 5vw, 56px) clamp(40px, 8vw, 120px);
+  align-items: center;
+  row-gap: clamp(28px, 3.5vw, 40px);
+  column-gap: clamp(40px, 7vw, 100px);
 }
 
-@media (max-width: 760px) {
+@media (max-width: 860px) {
   .grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 32px;
+    row-gap: 28px;
   }
 }
