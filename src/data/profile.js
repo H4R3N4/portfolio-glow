@@ -6,7 +6,7 @@ export const profile = {
   role: 'Software engineer.',
   // TODO: remplacer par votre vraie présentation
   intro:
-    'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+    'I\'m a recent Master\'s graduate in Software Engineering with 3+ years of experience in web development and software design. Driven by curiosity and passion, I\'m eager to take on new challenges, sharpen my skills, and build meaningful digital solutions.',
 };
 
 export const testimonial = {

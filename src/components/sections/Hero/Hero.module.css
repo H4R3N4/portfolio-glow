@@ -32,27 +32,23 @@
 .text {
   display: flex;
   flex-direction: column;
-  gap: clamp(8px, 1.6vh, 14px);
+  gap: clamp(14px, 2.6vh, 24px);
 }
 
-.greeting {
-  font-size: var(--fs-hero-greeting);
-  line-height: 1.15;
+/* Titre principal de la page : "hey! I'm Nofy." */
+.title {
+  font-size: var(--fs-hero-title);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
 }
 
 .accent {
   color: var(--color-accent);
 }
 
-.role {
-  font-size: var(--fs-hero-role);
-  font-weight: 600;
-  line-height: 1.05;
-  letter-spacing: -0.02em;
-}
-
 .intro {
-  max-width: 480px;
+  max-width: 540px;
   font-size: var(--fs-hero-intro);
   line-height: 1.5;
   color: rgba(255, 255, 255, 0.8);

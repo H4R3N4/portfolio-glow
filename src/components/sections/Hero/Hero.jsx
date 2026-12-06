@@ -12,10 +12,9 @@ export default function Hero() {
       <div className={`container ${styles.inner}`}>
         <div className={styles.content}>
           <div className={styles.text}>
-            <p className={styles.greeting}>
+            <h1 className={styles.title}>
               hey! I’m <span className={styles.accent}>{profile.nickname}</span>.
-            </p>
-            <h1 className={styles.role}>{profile.role}</h1>
+            </h1>
             <p className={styles.intro}>{profile.intro}</p>
           </div>
 
