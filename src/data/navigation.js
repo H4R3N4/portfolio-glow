@@ -1,6 +1,7 @@
+// labelKey : clé de traduction (voir src/i18n/translations.js)
 export const navLinks = [
-  { id: 'home', label: 'Home' },
-  { id: 'skills', label: 'Skills' },
-  { id: 'experiences', label: 'Experiences' },
-  { id: 'projects', label: 'Projects' },
+  { id: 'home', labelKey: 'nav.home' },
+  { id: 'skills', labelKey: 'nav.skills' },
+  { id: 'experiences', labelKey: 'nav.experiences' },
+  { id: 'projects', labelKey: 'nav.projects' },
 ];

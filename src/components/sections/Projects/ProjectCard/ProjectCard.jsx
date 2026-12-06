@@ -1,4 +1,5 @@
 import TagList from '@/components/ui/TagList/TagList';
+import { useLanguage } from '@/i18n/LanguageContext';
 import styles from './ProjectCard.module.css';
 
 function GithubIcon() {
@@ -19,20 +20,14 @@ function ExternalIcon() {
   );
 }
 
-export default function ProjectCard({
-  title,
-  image,
-  description,
-  tags,
-  repoUrl,
-  liveUrl,
-  lang = 'en',
-}) {
+export default function ProjectCard({ title, image, description, tags, repoUrl, liveUrl }) {
+  const { t, localize } = useLanguage();
+
   return (
     <article className={styles.card}>
       <div className={styles.media}>
         {image ? (
-          <img className={styles.image} src={image} alt={`Capture d'écran de ${title}`} loading="lazy" />
+          <img className={styles.image} src={image} alt={t('projects.screenshot', { title })} loading="lazy" />
         ) : (
           <div className={styles.placeholder} aria-hidden="true" />
         )}
@@ -44,7 +39,7 @@ export default function ProjectCard({
               className={styles.iconButton}
               target="_blank"
               rel="noreferrer"
-              aria-label={`${title} : code source`}
+              aria-label={t('projects.repo', { title })}
             >
               <GithubIcon />
             </a>
@@ -55,7 +50,7 @@ export default function ProjectCard({
               className={styles.iconButton}
               target="_blank"
               rel="noreferrer"
-              aria-label={`${title} : voir le site`}
+              aria-label={t('projects.live', { title })}
             >
               <ExternalIcon />
             </a>
@@ -64,7 +59,7 @@ export default function ProjectCard({
       </div>
 
       <h3 className={styles.title}>{title}</h3>
-      {description && <p className={styles.description}>{description[lang] ?? description.en}</p>}
+      {description && <p className={styles.description}>{localize(description)}</p>}
       <TagList items={tags} className={styles.tags} />
     </article>
   );

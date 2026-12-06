@@ -1,11 +1,14 @@
 import { contacts } from '@/data/contact';
+import { useLanguage } from '@/i18n/LanguageContext';
 import styles from './Footer.module.css';
 
 export default function Footer() {
+  const { t } = useLanguage();
+
   return (
     <footer id="contact" className={styles.footer}>
       <div className="container">
-        <p className={styles.callout}>I want to work with you, just contact me!</p>
+        <p className={styles.callout}>{t('footer.callout')}</p>
 
         <ul className={styles.list}>
           {contacts.map((contact) => (

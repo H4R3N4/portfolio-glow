@@ -72,7 +72,7 @@ export const projects = [
     liveUrl: 'https://niakama.netlify.app',
     description: {
       en: 'Professional portfolio for a sigma company.',
-      fr: "Portfolio profesionnelle d'une entreprise sigma",
+      fr: "Portfolio professionnel d'une entreprise sigma.",
     },
   },
   {
@@ -96,7 +96,7 @@ export const projects = [
     liveUrl: 'https://app.mymedikiosk.com',
     description: {
       en: 'Online pharmaceutical kiosk management application with a full management interface and dashboard.',
-      fr: 'Application de gestion de kiosques pharmaceutique en ligne avec interface complète de gestion et Tableau de bord.',
+      fr: 'Application de gestion de kiosques pharmaceutiques en ligne avec interface complète de gestion et tableau de bord.',
     },
   },
   {
@@ -109,7 +109,7 @@ export const projects = [
     liveUrl: null,
     description: {
       en: 'My professional portfolio.',
-      fr: 'Mon portfolio professionnelle',
+      fr: 'Mon portfolio professionnel.',
     },
   },
 ];

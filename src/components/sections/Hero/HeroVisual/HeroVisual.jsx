@@ -3,6 +3,7 @@ import htmlIcon from '@/assets/icons/html.svg';
 import cssIcon from '@/assets/icons/css.svg';
 import nodeIcon from '@/assets/icons/nodejs.svg';
 import figmaIcon from '@/assets/icons/figma.svg';
+import { useLanguage } from '@/i18n/LanguageContext';
 import styles from './HeroVisual.module.css';
 
 /*
@@ -20,6 +21,8 @@ const orbitIcons = [
 
 /** Illustration du Hero : photo + cercles concentriques + logos en orbite. */
 export default function HeroVisual() {
+  const { t } = useLanguage();
+
   return (
     <div className={styles.visual}>
       <div className={styles.orbits} aria-hidden="true">
@@ -28,7 +31,7 @@ export default function HeroVisual() {
         <div className={`${styles.ring} ${styles.small}`} />
       </div>
 
-      <img className={styles.illustration} src={codeEatSleep} alt="Code, Eat, Sleep, Repeat" />
+      <img className={styles.illustration} src={codeEatSleep} alt={t('hero.photoAlt')} />
 
       {orbitIcons.map((icon, index) => (
         <span

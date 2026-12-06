@@ -1,0 +1,75 @@
+[
+  {
+    "id": "tetika",
+    "company": { "fr": "Entreprise Tetika SARL", "en": "Tetika SARL" },
+    "role": { "fr": "Développeur Fullstack", "en": "Full Stack Developer" },
+    "tag": { "fr": "Expérience pro", "en": "Professional" },
+    "period": { "fr": "Début août 2026 - janvier 2027", "en": "Aug 2026 - Jan 2027" },
+    "description": {
+      "fr": "Développeur Fullstack et DevOps.",
+      "en": "Full Stack and DevOps Developer."
+    },
+    "missions": {
+      "fr": [
+        "Conception, réalisation et maintenance d'un tableur collaboratif en temps réel intégré dans la plateforme Manao."
+      ],
+      "en": [
+        "Design, development and maintenance of a collaborative spreadsheet in real time integrated into the Manao platform."
+      ]
+    },
+    "technologies": ["Manao", "Fullstack", "DevOps"]
+  },
+  {
+    "id": "medikiosk",
+    "company": { "fr": "Medikiosk", "en": "Medikiosk" },
+    "role": { "fr": "Développeur Full Stack", "en": "Full Stack Developer" },
+    "tag": { "fr": "Expérience pro", "en": "Professional" },
+    "period": { "fr": "Début mars 2025 - janvier 2026", "en": "Mar 2025 - Jan 2026" },
+    "description": null,
+    "missions": {
+      "fr": [
+        "Prise en main, refonte, développement et déploiement de l'application de gestion de kiosques en ligne Medikiosk."
+      ],
+      "en": [
+        "Onboarding, redesign, development and deployment of the Medikiosk online kiosk management application."
+      ]
+    },
+    "technologies": ["Laravel Nova", "Next JS", "Docker"]
+  },
+  {
+    "id": "coliwaiz",
+    "company": { "fr": "Coliwaiz Madagascar", "en": "Coliwaiz Madagascar" },
+    "role": { "fr": "Stagiaire Développeur", "en": "Developer Intern" },
+    "tag": { "fr": "Stage", "en": "Internship" },
+    "period": { "fr": "L3", "en": "L3" },
+    "description": null,
+    "missions": {
+      "fr": [
+        "Mise en place et conception du service de support client et de la messagerie interne d'une bourse de fret.",
+        "Implémentation des Webhooks et des notifications par e-mail au sein de la plateforme."
+      ],
+      "en": [
+        "Design and implementation of the customer support service and internal messaging for a freight exchange platform.",
+        "Implementation of Webhooks and email notifications within the platform."
+      ]
+    },
+    "technologies": ["Laravel", "API", "Webhooks"]
+  },
+  {
+    "id": "office-du-bacc",
+    "company": { "fr": "Office du Baccalauréat Fianarantsoa", "en": "Baccalaureate Office, Fianarantsoa" },
+    "role": { "fr": "Stagiaire Développeur", "en": "Developer Intern" },
+    "tag": { "fr": "Stage", "en": "Internship" },
+    "period": { "fr": "L2", "en": "L2" },
+    "description": null,
+    "missions": {
+      "fr": [
+        "Conception et mise en œuvre d'une application de suivi des étapes de légalisation des actes administratifs."
+      ],
+      "en": [
+        "Design and implementation of an application to track the legalization steps of administrative documents."
+      ]
+    },
+    "technologies": ["Web App"]
+  }
+]

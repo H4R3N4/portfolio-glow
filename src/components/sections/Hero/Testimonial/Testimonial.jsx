@@ -1,8 +1,11 @@
 import { testimonial } from '@/data/profile';
+import { useLanguage } from '@/i18n/LanguageContext';
 import styles from './Testimonial.module.css';
 
 /** Carte de recommandation en verre dépoli. */
 export default function Testimonial() {
+  const { localize } = useLanguage();
+
   return (
     <figure className={styles.card}>
       <span className={styles.quoteMark} aria-hidden="true">
@@ -10,7 +13,7 @@ export default function Testimonial() {
       </span>
 
       <div className={styles.body}>
-        <blockquote className={styles.quote}>{testimonial.quote}</blockquote>
+        <blockquote className={styles.quote}>{localize(testimonial.quote)}</blockquote>
 
         <figcaption className={styles.author}>
           <img className={styles.avatar} src={testimonial.avatar} alt="" />

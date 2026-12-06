@@ -2,20 +2,19 @@ import { useEffect, useRef, useState } from 'react';
 import flagUk from '@/assets/images/flag-uk.png';
 import flagFr from '@/assets/images/flag-fr.png';
 import chevronDown from '@/assets/icons/chevron-down.svg';
+import { useLanguage } from '@/i18n/LanguageContext';
 import styles from './LanguageSwitcher.module.css';
 
+// Chaque langue garde son nom dans sa propre langue
 const languages = [
   { code: 'en', label: 'English', flag: flagUk },
   { code: 'fr', label: 'Français', flag: flagFr },
 ];
 
-/**
- * Sélecteur de langue (pilule en verre dépoli).
- * Il ne gère pour l'instant que l'affichage : la traduction du contenu
- * reste à brancher (ex. react-i18next) via `onChange`.
- */
-export default function LanguageSwitcher({ onChange }) {
-  const [current, setCurrent] = useState(languages[0]);
+/** Sélecteur de langue (pilule en verre dépoli) : change la langue de tout le site. */
+export default function LanguageSwitcher() {
+  const { lang, setLang, t } = useLanguage();
+  const current = languages.find((language) => language.code === lang) ?? languages[0];
   const [open, setOpen] = useState(false);
   const rootRef = useRef(null);
 
@@ -39,9 +38,8 @@ export default function LanguageSwitcher({ onChange }) {
   }, [open]);
 
   const select = (language) => {
-    setCurrent(language);
+    setLang(language.code);
     setOpen(false);
-    onChange?.(language.code);
   };
 
   return (
@@ -51,6 +49,7 @@ export default function LanguageSwitcher({ onChange }) {
         className={styles.trigger}
         aria-haspopup="listbox"
         aria-expanded={open}
+        aria-label={`${t('language.label')} : ${current.label}`}
         onClick={() => setOpen((value) => !value)}
       >
         <img className={styles.flag} src={current.flag} alt="" />
@@ -63,7 +62,7 @@ export default function LanguageSwitcher({ onChange }) {
       </button>
 
       {open && (
-        <ul className={styles.menu} role="listbox" aria-label="Langue">
+        <ul className={styles.menu} role="listbox" aria-label={t('language.label')}>
           {languages.map((language) => (
             <li key={language.code}>
               <button
