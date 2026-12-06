@@ -1,0 +1,23 @@
+﻿.root {
+  position: relative;
+}
+
+/* Copie invisible du texte complet : rÃ©serve la hauteur finale */
+.ghost {
+  visibility: hidden;
+}
+
+/* Texte en cours de frappe, posÃ© par-dessus la copie */
+.typed {
+  position: absolute;
+  inset: 0;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

@@ -23,7 +23,8 @@ export function useScrollReveal() {
         { rootMargin: '0px 0px -8% 0px' },
       );
       const limit = window.innerHeight * 0.92;
-      document.querySelectorAll('[data-reveal]').forEach((el) => {
+      // [data-manual] : éléments pilotés par leur composant (ex. le Hero)
+      document.querySelectorAll('[data-reveal]:not([data-manual])').forEach((el) => {
         // déjà à l'écran (le Hero) : on l'affiche tout de suite
         if (el.getBoundingClientRect().top < limit) el.dataset.shown = '';
         else observer.observe(el);
