@@ -16,6 +16,7 @@ const floatingIcons = [
 export default function HeroVisual() {
   return (
     <div className={styles.visual}>
+      <div className={styles.ringOuter} aria-hidden="true" />
       <div className={styles.ring} aria-hidden="true" />
       <img className={styles.illustration} src={codeEatSleep} alt="Code, Eat, Sleep, Repeat" />
 

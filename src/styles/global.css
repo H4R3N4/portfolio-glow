@@ -17,11 +17,24 @@
   /* Typographie */
   --font-main: 'Outfit', system-ui, sans-serif;
 
+  /* Échelle de tailles fluide : clamp(min, idéal, max).
+     Les tailles du Hero dépendent aussi de la hauteur (vh) pour que
+     la section tienne sur un petit écran d'ordinateur portable. */
+  --fs-xs: 12px;
+  --fs-sm: 14px;
+  --fs-base: clamp(14px, 0.5rem + 0.6vw, 16px);
+  --fs-md: clamp(15px, 0.6rem + 0.7vw, 18px);
+  --fs-lg: clamp(18px, 0.8rem + 0.9vw, 22px);
+  --fs-xl: clamp(26px, 1rem + 1.8vw, 36px);
+  --fs-hero-greeting: clamp(30px, min(3.6vw, 6.5vh), 56px);
+  --fs-hero-role: clamp(42px, min(5.8vw, 11vh), 76px);
+  --fs-hero-intro: clamp(15px, min(1.3vw, 2.4vh), 20px);
+
   /* Mise en page */
   --container-width: 1200px;
-  --container-padding: 24px;
-  --header-height: 120px;
-  --section-gap: 160px;
+  --container-padding: clamp(20px, 4vw, 48px);
+  --header-height: 84px;
+  --section-gap: clamp(80px, 10vw, 128px);
 }
 
 *,
@@ -87,8 +100,7 @@ section[id] {
 
 @media (max-width: 768px) {
   :root {
-    --header-height: 140px;
-    --section-gap: 100px;
+    --header-height: 120px;
   }
 }
 

@@ -1,5 +1,5 @@
 .list {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px 11px;
+  gap: 8px;
 }

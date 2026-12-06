@@ -6,7 +6,7 @@
 .media {
   position: relative;
   aspect-ratio: 432 / 251;
-  border: 5px solid var(--color-accent);
+  border: 3px solid var(--color-accent);
   border-radius: 14px;
   overflow: hidden;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
@@ -39,10 +39,10 @@
 .iconButton {
   display: grid;
   place-items: center;
-  width: 40px;
-  height: 40px;
+  width: 34px;
+  height: 34px;
   border: 1px solid var(--color-border);
-  border-radius: 10px;
+  border-radius: 9px;
   background: var(--glass-25);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
@@ -54,20 +54,12 @@
 }
 
 .title {
-  margin-top: 21px;
-  padding-left: 9px;
-  font-size: 30px;
+  margin-top: 16px;
+  font-size: var(--fs-lg);
   font-weight: 400;
   line-height: 1.25;
 }
 
 .tags {
-  margin-top: 6px;
-  padding-left: 9px;
-}
-
-@media (max-width: 768px) {
-  .title {
-    font-size: 24px;
-  }
+  margin-top: 10px;
 }

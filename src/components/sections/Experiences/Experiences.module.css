@@ -6,29 +6,27 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 72px;
+  gap: clamp(36px, 5vw, 56px);
+  max-width: 860px;
+  margin: 0 auto;
   list-style: none;
 }
 
-/* Trait vertical de la frise, centré sous les pastilles (80px) */
+/* Trait vertical de la frise, centré sous les pastilles (56px) */
 .timeline::before {
   content: '';
   position: absolute;
   top: 0;
   bottom: 0;
-  left: 35px;
-  width: 10px;
-  border-radius: 5px;
+  left: 25px;
+  width: 6px;
+  border-radius: 3px;
   background: var(--color-text);
 }
 
 @media (max-width: 768px) {
-  .timeline {
-    gap: 48px;
-  }
-
   .timeline::before {
-    left: 23px;
-    width: 6px;
+    left: 19px;
+    width: 4px;
   }
 }

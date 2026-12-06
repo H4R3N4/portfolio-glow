@@ -4,14 +4,14 @@
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 414px));
+  grid-template-columns: repeat(2, minmax(0, 380px));
   justify-content: center;
-  gap: 77px 120px;
+  gap: clamp(32px, 5vw, 56px) clamp(40px, 8vw, 120px);
 }
 
-@media (max-width: 900px) {
+@media (max-width: 760px) {
   .grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 48px;
+    gap: 32px;
   }
 }

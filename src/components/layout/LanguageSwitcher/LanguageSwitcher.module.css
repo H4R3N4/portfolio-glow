@@ -13,23 +13,23 @@
   composes: glass;
   display: flex;
   align-items: center;
-  gap: 10px;
-  height: 62px;
-  padding: 0 20px;
+  gap: 8px;
+  height: 42px;
+  padding: 0 14px;
   border-radius: 30px;
-  font-size: 18px;
+  font-size: var(--fs-sm);
 }
 
 .flag {
-  width: 41px;
-  height: 21px;
-  border-radius: 7px;
+  width: 28px;
+  height: 15px;
+  border-radius: 4px;
   object-fit: cover;
 }
 
 .chevron {
-  width: 17px;
-  height: 17px;
+  width: 14px;
+  height: 14px;
   transition: transform 0.2s ease;
 }
 
@@ -53,9 +53,9 @@
   align-items: center;
   gap: 10px;
   width: 100%;
-  padding: 10px 12px;
+  padding: 8px 10px;
   border-radius: 12px;
-  font-size: 16px;
+  font-size: var(--fs-sm);
   text-align: left;
   white-space: nowrap;
 }
@@ -67,13 +67,7 @@
 
 @media (max-width: 768px) {
   .trigger {
-    height: 48px;
-    padding: 0 14px;
-    font-size: 16px;
-  }
-
-  .flag {
-    width: 32px;
-    height: 17px;
+    height: 38px;
+    padding: 0 12px;
   }
 }

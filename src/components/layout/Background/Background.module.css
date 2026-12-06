@@ -29,25 +29,16 @@
 
 .glass {
   position: absolute;
-  top: -107px;
-  right: -160px;
-  width: 650px;
-  border-radius: 102px;
+  top: -6vh;
+  right: -8vw;
+  width: clamp(260px, 34vw, 520px);
   opacity: 0.9;
-}
-
-@media (max-width: 1024px) {
-  .glass {
-    width: 420px;
-    right: -140px;
-    opacity: 0.5;
-  }
 }
 
 @media (max-width: 768px) {
   .glass {
-    width: 300px;
-    top: -60px;
+    top: -40px;
+    right: -100px;
     opacity: 0.35;
   }
 }

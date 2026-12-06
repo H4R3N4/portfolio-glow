@@ -2,13 +2,12 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 74px;
-  min-height: 27px;
-  padding: 6px 12px;
-  border: 1px solid var(--color-border);
+  min-width: 64px;
+  padding: 5px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
   border-radius: 30px;
-  font-size: 12px;
-  line-height: 1;
+  font-size: var(--fs-xs);
+  line-height: 1.2;
   text-align: center;
   white-space: nowrap;
   transition: border-color 0.2s ease, color 0.2s ease;
