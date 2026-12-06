@@ -55,10 +55,13 @@
 /* ---- Photo ---- */
 .illustration {
   position: relative;
-  width: 78%;
+  /* La photo (profile-hero.png) a une grande marge transparente en haut :
+     on l'élargit et on laisse "cover" couper ce vide, pour que la personne
+     ait la même taille que sur l'ancienne photo (code-eat-sleep.png, à 78 %). */
+  width: 87%;
   height: 100%;
   margin: 0 auto;
-  object-fit: contain;
+  object-fit: cover;
   object-position: bottom;
 }
 

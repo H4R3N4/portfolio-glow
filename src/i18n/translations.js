@@ -16,7 +16,7 @@ export const translations = {
     'hero.greeting': 'hey! I’m',
     'hero.contact': 'Contact me',
     'hero.contactAria': 'Contact by message',
-    'hero.photoAlt': 'Nofy wearing a “code, eat, sleep, repeat” T-shirt',
+    'hero.photoAlt': 'Portrait of Nofy',
 
     'services.title': 'What I do',
     'skills.title': 'Skills',
@@ -42,7 +42,7 @@ export const translations = {
     'hero.greeting': 'Hey! Je suis',
     'hero.contact': 'Me contacter',
     'hero.contactAria': 'Me contacter par message',
-    'hero.photoAlt': 'Nofy portant un t-shirt « code, eat, sleep, repeat »',
+    'hero.photoAlt': 'Portrait de Nofy',
 
     'services.title': 'Ce que je fais',
     'skills.title': 'Compétences',

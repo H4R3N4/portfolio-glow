@@ -1,4 +1,4 @@
-import codeEatSleep from '@/assets/images/code-eat-sleep.png';
+import profilePhoto from '@/assets/images/profile-hero.png';
 import htmlIcon from '@/assets/icons/html.svg';
 import cssIcon from '@/assets/icons/css.svg';
 import nodeIcon from '@/assets/icons/nodejs.svg';
@@ -31,7 +31,7 @@ export default function HeroVisual(props) {
         <div className={`${styles.ring} ${styles.small}`} />
       </div>
 
-      <img className={styles.illustration} src={codeEatSleep} alt={t('hero.photoAlt')} />
+      <img className={styles.illustration} src={profilePhoto} alt={t('hero.photoAlt')} />
 
       {orbitIcons.map((icon, index) => (
         <span
