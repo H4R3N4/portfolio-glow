@@ -29,16 +29,19 @@
 
 .glass {
   position: absolute;
-  top: -6vh;
-  right: -8vw;
-  width: clamp(260px, 34vw, 520px);
+  top: -30px;
+  right: -40px;
+  width: clamp(240px, 27vw, 420px);
   opacity: 0.9;
+  /* Image retournée (180°) comme dans la maquette Figma */
+  transform: rotate(180deg);
 }
 
 @media (max-width: 768px) {
   .glass {
-    top: -40px;
-    right: -100px;
+    top: -20px;
+    right: -60px;
+    width: 180px;
     opacity: 0.35;
   }
 }

@@ -1,34 +1,58 @@
-/* Taille calée sur la hauteur de l'écran pour toujours tenir dans le Hero */
+/*
+ * Bloc de l'illustration du Hero.
+ * Sa taille suit la hauteur de l'écran pour toujours tenir dans le Hero.
+ * C'est un "container" : à l'intérieur, 1cqw = 1 % de sa largeur.
+ */
 .visual {
+  /* Diamètres des trois cercles, en cqw (% de la largeur du bloc) */
+  --d-small: 56;
+  --d-medium: 86;
+  --d-large: 118;
+  /* Centre des cercles : placé pour que le bas du grand cercle touche
+     exactement le bas du bloc (= bas de l'écran), cercles fermés */
+  --center-y: calc(100% - var(--d-large) * 0.5cqw - 1px);
+  /* Taille commune des logos en orbite */
+  --icon-size: 11cqw;
+
   position: relative;
-  width: min(100%, 64vh, 440px);
+  width: min(100%, 64vh, 520px);
   aspect-ratio: 1 / 1.1;
   margin-left: auto;
+  container-type: inline-size;
 }
 
-/* Deux cercles concentriques, comme dans la maquette */
-.ring,
-.ringOuter {
+/* ---- Cercles concentriques ---- */
+.orbits {
   position: absolute;
-  left: 50%;
-  top: 55%;
-  border-radius: 50%;
-  transform: translate(-50%, -50%);
+  inset: 0;
   pointer-events: none;
 }
 
 .ring {
-  width: 92%;
+  position: absolute;
+  left: 50%;
+  top: var(--center-y);
   aspect-ratio: 1;
-  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
 }
 
-.ringOuter {
-  width: 128%;
-  aspect-ratio: 1;
+.small {
+  width: calc(var(--d-small) * 1cqw);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.medium {
+  width: calc(var(--d-medium) * 1cqw);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.large {
+  width: calc(var(--d-large) * 1cqw);
   border: 1px solid rgba(255, 255, 255, 0.25);
 }
 
+/* ---- Photo ---- */
 .illustration {
   position: relative;
   width: 78%;
@@ -38,37 +62,42 @@
   object-position: bottom;
 }
 
+/* ---- Logos posés sur un cercle ----
+   Point de départ : le centre des cercles. On tourne de --angle,
+   on avance du rayon, puis on annule la rotation pour garder le logo droit. */
+.orbitItem {
+  position: absolute;
+  left: 50%;
+  top: var(--center-y);
+  width: 0;
+  height: 0;
+  transform: rotate(var(--angle)) translateX(var(--radius)) rotate(calc(var(--angle) * -1));
+}
+
+.on-small {
+  --radius: calc(var(--d-small) * 0.5cqw);
+}
+
+.on-medium {
+  --radius: calc(var(--d-medium) * 0.5cqw);
+}
+
+.on-large {
+  --radius: calc(var(--d-large) * 0.5cqw);
+}
+
 .icon {
   position: absolute;
+  left: 0;
+  top: 0;
+  /* Même boîte carrée pour tous ; les logos non carrés (Figma) y sont centrés */
+  width: var(--icon-size);
+  height: var(--icon-size);
+  max-width: none;
+  object-fit: contain;
+  translate: -50% -50%;
   animation: float 5s ease-in-out infinite;
-  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.4));
-}
-
-.html {
-  top: 24%;
-  left: -2%;
-  width: 15%;
-}
-
-.css {
-  top: 50%;
-  left: -12%;
-  width: 13%;
-  animation-delay: -1.2s;
-}
-
-.node {
-  bottom: 6%;
-  left: 2%;
-  width: 11%;
-  animation-delay: -2.4s;
-}
-
-.figma {
-  top: 30%;
-  right: -4%;
-  width: 8%;
-  animation-delay: -3.6s;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.45));
 }
 
 @keyframes float {
@@ -78,13 +107,13 @@
   }
 
   50% {
-    transform: translateY(-10px);
+    transform: translateY(-8px);
   }
 }
 
 @media (max-width: 900px) {
   .visual {
-    width: min(80%, 340px);
-    margin: 24px auto 0;
+    width: min(78%, 340px);
+    margin: 32px auto 0;
   }
 }

@@ -1,22 +1,32 @@
 /* Le Hero remplit exactement l'écran sous l'en-tête */
 .hero {
   display: flex;
-  align-items: center;
   min-height: calc(100svh - var(--header-height));
-  padding: clamp(8px, 2vh, 24px) 0 clamp(16px, 4vh, 40px);
+  padding-top: clamp(8px, 2vh, 24px);
+  /* Les cercles dépassant sous la photo sont coupés net au bas de l'écran,
+     comme le cadre dans Figma */
+  overflow: hidden;
 }
 
 .inner {
   display: grid;
   grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
-  align-items: center;
   gap: clamp(24px, 4vw, 64px);
 }
 
+/* Le texte reste centré verticalement... */
 .content {
   display: flex;
   flex-direction: column;
+  align-self: center;
   max-width: 700px;
+  padding-bottom: clamp(16px, 4vh, 40px);
+}
+
+/* ...et l'illustration est posée sur le bas de l'écran :
+   la coupure de la photo tombe exactement sur le bord de la première page */
+.inner > :last-child {
+  align-self: end;
 }
 
 .text {
@@ -100,5 +110,6 @@
 
   .content {
     max-width: none;
+    padding-bottom: 0;
   }
 }
