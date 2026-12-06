@@ -1,4 +1,4 @@
-import profilePhoto from '@/assets/images/profile-hero.png';
+import profilePhoto from '@/assets/images/code-eat-sleep.png';
 import htmlIcon from '@/assets/icons/html.svg';
 import cssIcon from '@/assets/icons/css.svg';
 import nodeIcon from '@/assets/icons/nodejs.svg';
